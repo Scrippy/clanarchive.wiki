@@ -1,1 +1,3 @@
-Welcome to the clanarchive wiki!
+Project for Web.Archive.Org
+
+---
